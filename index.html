@@ -16,6 +16,7 @@ a{color:#ffd21f}a:hover{color:#ffffff}
 button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ffffff;outline-offset:3px}
 [hidden]{display:none!important}
 html[lang=en] .v-ru,html[lang=ru] .v-en{display:none}
+.page,.one .list,.tohome{display:none}.one .tohome{display:inline}.page.on{display:block}
 </style>
 <script>
 // a saved choice wins; otherwise Russian for Russian browsers, English for everyone else
@@ -32,6 +33,7 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <nav aria-label="Главное меню" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 28px">
 <a href="#top-ru" style="font-family: 'Dela Gothic One', Arial, sans-serif; font-size: 20px; color: #ffffff; text-decoration: none; padding: 10px 0">YouTubeSerj</a>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px">
+<span class="tohome"><a href="#top-ru" style="color: #ffffff; padding: 11px 0">Главная страница</a></span>
 <a href="#mods-ru" style="color: #ffffff; padding: 11px 0">Мои моды</a>
 <a href="#fixed-ru" style="color: #ffffff; padding: 11px 0">Подправленные</a>
 <a href="#setup-ru" style="color: #ffffff; padding: 11px 0">Как поставить</a>
@@ -46,6 +48,7 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 </nav>
 </header>
 
+<div class="list">
 <section id="top-ru" style="background: #c3131f; padding: 0 5vw 56px">
 <img loading="lazy" width="1600" height="900" src="cover-ru.jpg" alt="Обложка в стиле комикса: игрок в шлеме виртуальной реальности с сигарой, взрыв, монетка и котёнок" style="display: block; width: 100%; height: auto; max-width: 1200px; margin: 0 auto; aspect-ratio: 16 / 9; object-fit: cover">
 <div style="max-width: 1200px; margin: 0 auto; padding: 40px 0 0; display: flex; flex-wrap: wrap; gap: 28px 56px; align-items: flex-end">
@@ -63,7 +66,7 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <section id="mods-ru" style="background: #ffd21f; color: #17070a; padding: 64px 5vw 72px">
 <div style="max-width: 1200px; margin: 0 auto">
 <h2 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4vw, 44px); line-height: 1.1">Мои моды</h2>
-<p style="margin: 14px 0 0; max-width: 640px">Придумал YouTubeSerj, сделано вместе с Claude. Для GTA V Legacy и GTAVXR. Скачивание скоро появится.</p>
+<p style="margin: 14px 0 0; max-width: 640px">Придумал YouTubeSerj, сделано вместе с Claude. Для GTA V Legacy и GTAVXR. Сначала идут проверенные моды, за ними те, что ещё в тесте.</p>
 <div role="group" aria-label="Показать моды" style="display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 24px">
 
 <button type="button" data-do="tab:all" aria-pressed="true" style="min-height: 46px; padding: 0 20px; border: 2px solid #17070a; border-radius: 6px; font: 700 16px Rubik, Arial, sans-serif; cursor: pointer; background: #17070a; color: #ffffff">Все</button>
@@ -86,59 +89,17 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Сигара и зажигалка</h3>
 <span style="font-size: 15px; color: #5c4a4c">версия 6.5</span>
 </div>
-<p style="margin: 0">Прикури от огонька, поднеси ко рту и выдохни дым. Есть обычная сигара, «Молотов» и «Петарда», которая взрывается.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Два быстрых нажатия A</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
+<a href="#mod-cigar" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-cigar.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-cigar" aria-label="Скачать: Сигара и зажигалка" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Скачать</a>
 </article>
 
 <article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Монетка</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 4.9</span>
+<span style="font-size: 15px; color: #5c4a4c">версия 5.0</span>
 </div>
-<p style="margin: 0">Подбрось монетку взмахом руки. Она летит по дуге, звенит и показывает орла или решку.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Держи X три секунды</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
-</article>
-
-<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Шарик с водой</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 1.1</span>
-</div>
-<p style="margin: 0">Кинь шарик в прохожего. Брызги, мокрая одежда и возмущённые крики.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Берётся в телефоне, бросок на A</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
-</article>
-
-<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Бросок гранаты по дуге</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 1.8</span>
-</div>
-<p style="margin: 0">Красный светящийся шарик показывает, куда упадёт граната или коктейль Молотова.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Дальность зависит от угла руки</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
-</article>
-
-<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Наручные часы</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 2.3</span>
-</div>
-<p style="margin: 0">Поднеси запястье к глазам, и на нём загорится экран с настоящим временем и уведомлениями с компьютера.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Надеваются через телефон</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
-</article>
-
-<article data-c="drive" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Круиз-контроль</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 2.0</span>
-</div>
-<p style="margin: 0">Машина сама держит скорость на поворотах и кочках, а рука свободна.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Дважды левая боковая кнопка</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
+<a href="#mod-coin" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-coin.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-coin" aria-label="Скачать: Монетка" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Скачать</a>
 </article>
 
 <article data-c="drive" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
@@ -146,9 +107,8 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Гараж</h3>
 <span style="font-size: 15px; color: #5c4a4c">версия 1.5</span>
 </div>
-<p style="margin: 0">Поставь машину у дома, и она останется там навсегда: тот же цвет, тюнинг и номер. Даже если разбил.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Сохраняется сама</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
+<a href="#mod-garage" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-garage.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-garage" aria-label="Скачать: Гараж" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Скачать</a>
 </article>
 
 <article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
@@ -156,59 +116,17 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Сесть в кресло</h3>
 <span style="font-size: 15px; color: #5c4a4c">версия 3.5</span>
 </div>
-<p style="margin: 0">Садись на диваны, стулья, скамейки и кровати. Подойди вплотную и посмотри на место.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Y, чтобы сесть и встать</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
+<a href="#mod-sit" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-sit.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-sit" aria-label="Скачать: Сесть в кресло" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Скачать</a>
 </article>
 
-<article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<article data-c="drive" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Дом у маяка</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 1.1</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Круиз-контроль</h3>
+<span style="font-size: 15px; color: #5c4a4c">версия 2.0</span>
 </div>
-<p style="margin: 0">Купи дом у маяка Эль-Гордо за миллион игровых долларов и заходи внутрь.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Жёлтый круг у двери, кнопка A</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
-</article>
-
-<article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Котята</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 0.6</span>
-</div>
-<p style="margin: 0">Три котёнка гоняют мячик, отдыхают и гуляют там, где ты их поселил.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Держи Y три секунды</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
-</article>
-
-<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Случаи на улице</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 1.0</span>
-</div>
-<p style="margin: 0">Примерно раз в полчаса к тебе подходит прохожий: просит подвезти, доверяет посылку, зовёт ловить вора или грабит.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Отвечай голосом: да или нет</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
-</article>
-
-<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Пульт погоды</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 1.3</span>
-</div>
-<p style="margin: 0">Солнце, туман, гроза или снег. Погода меняется плавно, за пятнадцать секунд.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Ctrl и Page Up или Page Down</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
-</article>
-
-<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Дела в кустах</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 0.6</span>
-</div>
-<p style="margin: 0">Шуточный мод. Персонаж приседает в кустах со смешными звуками. Если увидят, вызовут полицию.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Дважды X с пустыми руками</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
+<a href="#mod-cruise" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-cruise.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-cruise" aria-label="Скачать: Круиз-контроль" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Скачать</a>
 </article>
 
 <article data-c="set" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
@@ -216,19 +134,89 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Предметы в телефоне</h3>
 <span style="font-size: 15px; color: #5c4a4c">версия 6.4</span>
 </div>
-<p style="margin: 0">Общее меню всех модов прямо в телефоне героя: взять предмет, включить или выключить мод.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Телефон, «Настройки»</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
+<a href="#mod-items" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-items.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-items" aria-label="Скачать: Предметы в телефоне" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Скачать</a>
+</article>
+
+<article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Котята</h3>
+<span style="font-size: 15px; color: #5c4a4c">версия 0.6</span>
+</div>
+<a href="#mod-kittens" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-kittens.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-kittens" aria-label="Скачать: Котята" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Скачать</a>
+</article>
+
+<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Пульт погоды</h3>
+<span style="font-size: 15px; color: #5c4a4c">версия 1.3</span>
+</div>
+<a href="#mod-weather" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-weather.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-weather" aria-label="Скачать: Пульт погоды" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Скачать</a>
 </article>
 
 <article data-c="set" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Кино-цвет</h3>
-<span style="font-size: 15px; color: #5c4a4c">версия 1.0</span>
+<span style="font-size: 15px; color: #5c4a4c">в тесте</span>
 </div>
-<p style="margin: 0">Четыре киношные окраски картинки. Без размытия и зерна, поэтому в шлеме остаётся чётко.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Выбор в телефоне</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Скоро</button>
+<a href="#mod-film" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-film.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-film" aria-label="Тестировать: Кино-цвет" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Тестировать</a>
+</article>
+
+<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Шарик с водой</h3>
+<span style="font-size: 15px; color: #5c4a4c">в тесте</span>
+</div>
+<a href="#mod-balloon" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-balloon.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-balloon" aria-label="Тестировать: Шарик с водой" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Тестировать</a>
+</article>
+
+<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Бросок гранаты по дуге</h3>
+<span style="font-size: 15px; color: #5c4a4c">в тесте</span>
+</div>
+<a href="#mod-arc" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-arc.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-arc" aria-label="Тестировать: Бросок гранаты по дуге" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Тестировать</a>
+</article>
+
+<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Дела в кустах</h3>
+<span style="font-size: 15px; color: #5c4a4c">в тесте</span>
+</div>
+<a href="#mod-relief" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-relief.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-relief" aria-label="Тестировать: Дела в кустах" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Тестировать</a>
+</article>
+
+<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Случаи на улице</h3>
+<span style="font-size: 15px; color: #5c4a4c">в тесте</span>
+</div>
+<a href="#mod-stories" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-stories.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-stories" aria-label="Тестировать: Случаи на улице" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Тестировать</a>
+</article>
+
+<article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Дом у маяка</h3>
+<span style="font-size: 15px; color: #5c4a4c">в тесте</span>
+</div>
+<a href="#mod-house" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-house.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-house" aria-label="Тестировать: Дом у маяка" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Тестировать</a>
+</article>
+
+<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Наручные часы</h3>
+<span style="font-size: 15px; color: #5c4a4c">в тесте</span>
+</div>
+<a href="#mod-watch" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-watch.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-watch" aria-label="Тестировать: Наручные часы" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Тестировать</a>
 </article>
 
 </div>
@@ -340,7 +328,504 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 </div>
 </section>
 
-<footer style="background: #c3131f; padding: 32px 5vw">
+</div><div class="page" data-m="cigar" data-t="Сигара и зажигалка">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Сигара и зажигалка</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">версия 6.5</p>
+<img src="pic-cigar.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Прикури от огонька, поднеси ко рту и выдохни дым. Есть обычная сигара, «Молотов» и «Петарда», которая взрывается.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Достать сигару: дважды быстро нажми A с пустыми руками</li><li>Достать зажигалку: с сигарой в руке держи X три секунды. Щелчок крышки, чирк, огонёк</li><li>Прикурить: поднеси сигару к огоньку, она зашипит и загорится</li><li>Курить: поднеси горящую сигару ко рту, это затяжка. Убери, и выйдет дым</li><li>Выбросить сигару: нажми A. Летит туда, куда смотрит кончик</li><li>Убрать зажигалку: снова держи X три секунды</li><li>Выбросить зажигалку: коротко нажми X. Горящая поджигает разлитый бензин</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Три сигары и вейп</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Сменить сигару: держи A и качни левый стик вверх или вниз</li><li>Обычная сигара просто курится</li><li>Сигара Молотов при падении вспыхивает. Отходи от огня</li><li>Сигара петарда взрывается через две секунды после броска, но только если её прикурить. Незажжённую просто выбрасываешь</li><li>Вейп выбирается в телефоне. Зажигалка не нужна, вместо дыма большое облако пара</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Ещё</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Дальность броска: держи A и качни левый стик влево или вправо, от 0,5 до 10 метров</li><li>Модель зажигалки можно выбрать в телефоне</li><li>В машине всё работает так же</li><li>Если взять оружие, сигара убирается</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Cigar-6.5.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%A1%D0%B8%D0%B3%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B7%D0%B0%D0%B6%D0%B8%D0%B3%D0%B0%D0%BB%D0%BA%D0%B0%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%A1%D0%B8%D0%B3%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B7%D0%B0%D0%B6%D0%B8%D0%B3%D0%B0%D0%BB%D0%BA%D0%B0%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="coin" data-t="Монетка">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Монетка</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">версия 5.0</p>
+<img src="pic-coin.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Подбрось монетку взмахом руки. Она летит по дуге, звенит и показывает орла или решку.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как бросить</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Взять: с пустыми руками держи X три секунды. Отпустишь кнопку, а монетка останется в руке</li><li>Бросить: резко взмахни правой рукой вверх, кнопка не нужна</li><li>Она крутится, падает со звоном, и на экране пишется «Орёл!» или «Решка!»</li><li>Убрать без броска: снова держи X три секунды</li><li>Дальность: с монеткой в руке держи X и зажми A, метры бегут сами, от 0,5 до 15</li><li>В машине монетка появляется почти сразу</li><li>Бросать можно сколько угодно подряд. Каждая лежит минуту и исчезает</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Монетка и знакомство</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Женщина, которая окажется в трёх метрах от монетки, подходит и поднимает её</li><li>Она идёт рядом с тобой, садится к тебе в машину и рядом на диван</li><li>С тобой ходит только одна. Поднимет монетку другая, прежняя уйдёт</li><li>Попрощаться: держи B около секунды</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Для взрослых, 18+</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>В укромном месте появляется меню со сценами для взрослых. Без твоего выбора ничего не начнётся</li><li>Не включай их на стриме</li><li>Не нужно совсем: WomenPickUp=false в файле VRCoin.ini, и останется просто монетка</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Coin-5.0.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%BA%D0%B0%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%BA%D0%B0%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="garage" data-t="Гараж">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Гараж</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">версия 1.5</p>
+<img src="pic-garage.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Поставь машину у дома, и она останется там навсегда: тот же цвет, тюнинг и номер. Даже если разбил.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Привези машину домой, поставь в гараж или во двор и выйди. Она сохранится сама</li><li>Уехал, разбил, бросил в городе: вернёшься домой, а она снова стоит целая</li><li>Сохраняются цвет, тюнинг и номер</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Где работает</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Дома Франклина, Майкла, Тревора и Флойда и дом у маяка</li><li>До четырёх машин на гараж</li><li>На дороге у дома машина не сохранится, мод подскажет заехать во двор</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Ещё</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Переставил машину в другой гараж: теперь она живёт там, двойника не будет</li><li>Убрать: встань рядом, телефон, «Настройки», «Гараж», «Удалить сохранённую рядом»</li><li>Лодки, самолёты и личная машина героя не сохраняются</li><li>Во время миссий мод ничего не трогает</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Garage-1.5.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%93%D0%B0%D1%80%D0%B0%D0%B6%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%93%D0%B0%D1%80%D0%B0%D0%B6%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="sit" data-t="Сесть в кресло">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Сесть в кресло</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">версия 3.5</p>
+<img src="pic-sit.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Садись на диваны, стулья, скамейки и кровати. Подойди вплотную и посмотри на место.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Подойди к креслу, стулу, дивану или скамейке и посмотри на место. Появится «Y - сесть»</li><li>Нажми Y. Мод сам найдёт спинку и посадит правильно</li><li>Встать: снова Y или качни левый стик</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Дома</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Сесть можно на любой диван, стул, кресло и пуфик, на кровать тоже</li><li>Красный диван у Франклина: сидя нажми A, включится телевизор. Второе нажатие меняет канал, третье выключает</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Если подсказки нет</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Встань спиной к дивану и нажми F6 или выбери «Сесть / встать» в телефоне</li><li>Рядом с машиной Y значит сесть в машину, поэтому садись через телефон</li><li>Сидишь криво: высота и поворот меняются в файле VRSit.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Sit-3.5.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%A1%D0%B5%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BA%D1%80%D0%B5%D1%81%D0%BB%D0%BE%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%A1%D0%B5%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BA%D1%80%D0%B5%D1%81%D0%BB%D0%BE%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="cruise" data-t="Круиз-контроль">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Круиз-контроль</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">версия 2.0</p>
+<img src="pic-cruise.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Машина сама держит скорость на поворотах и кочках, а рука свободна.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Разгонись хотя бы до 10 км/ч и дважды быстро нажми левую боковую кнопку</li><li>Машина держит скорость на поворотах и на кочках</li><li>Выключить: слегка нажми тормоз, сильно нажми газ или снова дважды левую боковую</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Ещё</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Во время круиза можно доставать оружие и стрелять, правая боковая кнопка не тормозит</li><li>С клавиатуры: NumPad 0</li><li>Кнопка и единицы, километры или мили, меняются в файле VRCruiseControl.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Cruise-Control-2.0.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%9A%D1%80%D1%83%D0%B8%D0%B7-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%9A%D1%80%D1%83%D0%B8%D0%B7-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="items" data-t="Предметы в телефоне">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Предметы в телефоне</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">версия 6.4</p>
+<img src="pic-items.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Общее меню всех модов прямо в телефоне героя: взять предмет, включить или выключить мод.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как открыть</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Достань телефон героя и открой «Настройки»: там будет меню модов</li><li>На клавиатуре F9</li><li>Когда сидишь, меню открывается сразу, как достал телефон</li><li>Обычное меню игры осталось: это последняя строка</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Что внутри</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Взять сигару, зажигалку, монетку или шарик</li><li>Сесть и встать</li><li>Гараж, дом у маяка, случаи на улице, кино-цвет</li><li>Включить или выключить любой мод, выбор запоминается</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Что нужно</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Поставь его первым: через него удобно управлять остальными</li><li>Пункт работает, только если стоит сам мод</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Items-6.4.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B%20%D0%B2%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B5%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B%20%D0%B2%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B5%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="kittens" data-t="Котята">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Котята</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">версия 0.6</p>
+<img src="pic-kittens.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Три котёнка гоняют мячик, отдыхают и гуляют там, где ты их поселил.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Встань там, где хочешь котят, и держи Y три секунды</li><li>Три котёнка гоняют мячик, отбивают его лапой, отдыхают и гуляют, каждый раз по-разному</li><li>Место запоминается, в следующий раз они будут там же</li><li>Перенести: держи Y три секунды на новом месте</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Ещё</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Рядом с машиной не получится, там Y сажает за руль. Отойди подальше</li><li>Сколько котят, решаешь ты в файле VRKittens.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Kittens-0.6.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%9A%D0%BE%D1%82%D1%8F%D1%82%D0%B0%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%9A%D0%BE%D1%82%D1%8F%D1%82%D0%B0%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="weather" data-t="Пульт погоды">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Пульт погоды</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">версия 1.3</p>
+<img src="pic-weather.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Солнце, туман, гроза или снег. Погода меняется плавно, за пятнадцать секунд.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Ctrl и Page Up: следующая погода</li><li>Ctrl и Page Down: предыдущая</li><li>По кругу: авто, солнце, ясно, облака, пасмурно, туман, дождь, гроза, снег</li><li>Меняется плавно, за пятнадцать секунд. Внизу экрана видно, что выбрано</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Ещё</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Выбери «Авто», и погода снова будет меняться сама</li><li>Клавиши и скорость смены меняются в файле VRWeatherControl.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Weather-Control-1.3.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%9F%D1%83%D0%BB%D1%8C%D1%82%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%9F%D1%83%D0%BB%D1%8C%D1%82%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="film" data-t="Кино-цвет">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Кино-цвет</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">в тесте</p>
+<img src="pic-film.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Четыре киношные окраски картинки. Без размытия и зерна, поэтому в шлеме остаётся чётко.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">Этот мод в тестировании</p><p style="margin: 6px 0 0">Он может работать некорректно: подвисать, странно выглядеть или делать не то, что ждёшь. Скачивая его, ты помогаешь его проверить.</p><p style="margin: 8px 0 0">Можешь и доработать его сам с помощью нейросети: исходный код лежит в архиве. Замечания и идеи пиши в комментариях внизу.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Телефон, «Настройки», «Кино-цвет»</li><li>Кино: тёплый свет и синие тени. Включено сразу</li><li>Ещё три: мягкий тёплый, жаркая пустыня и контраст</li><li>Сильнее или слабее: пять ступеней</li><li>Там же можно выключить</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Ещё</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Если игра сама меняет цвет, мод ждёт и потом возвращает твой</li><li>Для меню нужен мод «Предметы в телефоне»</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Film-Look-1.0.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать для теста</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%9A%D0%B8%D0%BD%D0%BE-%D1%86%D0%B2%D0%B5%D1%82%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%9A%D0%B8%D0%BD%D0%BE-%D1%86%D0%B2%D0%B5%D1%82%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="balloon" data-t="Шарик с водой">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Шарик с водой</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">в тесте</p>
+<img src="pic-balloon.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Брось шарик, и он лопнет: брызги, лужа и потушенный пожар.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">Этот мод в тестировании</p><p style="margin: 6px 0 0">Он может работать некорректно: подвисать, странно выглядеть или делать не то, что ждёшь. Скачивая его, ты помогаешь его проверить.</p><p style="margin: 8px 0 0">Можешь и доработать его сам с помощью нейросети: исходный код лежит в архиве. Замечания и идеи пиши в комментариях внизу.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Взять: с пустыми руками стой на месте и держи A три секунды. Отпустишь кнопку, а шарик останется в руке</li><li>Бросить: коротко нажми A. Летит туда, куда смотрит рука</li><li>При ударе он лопается: летят брызги, на земле остаётся лужа</li><li>Вода тушит огонь в четырёх метрах: землю, машины, людей и тебя самого</li><li>Убрать без броска: выбери его в телефоне или нажми F8</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Ещё</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Взять можно и через телефон: «Настройки», «Шарик с водой», или клавишей F8</li><li>Когда в руке сигара, зажигалка, монетка или оружие, шарик не берётся</li><li>В автобусе, такси, грузовиках и машинах спецслужб шарика нет, в обычной машине есть</li><li>Сила броска меняется в файле VRBalloon.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Water-Balloon-1.2.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать для теста</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%A8%D0%B0%D1%80%D0%B8%D0%BA%20%D1%81%20%D0%B2%D0%BE%D0%B4%D0%BE%D0%B9%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%A8%D0%B0%D1%80%D0%B8%D0%BA%20%D1%81%20%D0%B2%D0%BE%D0%B4%D0%BE%D0%B9%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="arc" data-t="Бросок гранаты по дуге">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Бросок гранаты по дуге</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">в тесте</p>
+<img src="pic-arc.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Красный светящийся шарик показывает, куда упадёт граната или коктейль Молотова.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">Этот мод в тестировании</p><p style="margin: 6px 0 0">Он может работать некорректно: подвисать, странно выглядеть или делать не то, что ждёшь. Скачивая его, ты помогаешь его проверить.</p><p style="margin: 8px 0 0">Можешь и доработать его сам с помощью нейросети: исходный код лежит в архиве. Замечания и идеи пиши в комментариях внизу.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Возьми гранату, коктейль Молотова, липкую бомбу или снежок</li><li>Красный светящийся шарик показывает, куда упадёт бросок</li><li>Рука опущена вниз: бросок совсем близко. Рука вытянута или поднята: как можно дальше</li><li>Когда замахиваешься, точка замирает там, куда ты целился</li><li>Бросай как обычно, прилетит туда</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Клавиши</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Insert: целиться рукой, взглядом или бросать как в обычной игре</li><li>Page Up и Page Down: предельная дальность, от 5 до 50 метров</li><li>Home: другой вид шарика</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Throw-Arc-1.8.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать для теста</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%91%D1%80%D0%BE%D1%81%D0%BE%D0%BA%20%D0%B3%D1%80%D0%B0%D0%BD%D0%B0%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%B4%D1%83%D0%B3%D0%B5%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%91%D1%80%D0%BE%D1%81%D0%BE%D0%BA%20%D0%B3%D1%80%D0%B0%D0%BD%D0%B0%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%B4%D1%83%D0%B3%D0%B5%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="relief" data-t="Дела в кустах">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Дела в кустах</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">в тесте</p>
+<img src="pic-relief.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Шуточный мод. Персонаж приседает в кустах со смешными звуками. Если увидят, вызовут полицию.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">Этот мод в тестировании</p><p style="margin: 6px 0 0">Он может работать некорректно: подвисать, странно выглядеть или делать не то, что ждёшь. Скачивая его, ты помогаешь его проверить.</p><p style="margin: 8px 0 0">Можешь и доработать его сам с помощью нейросети: исходный код лежит в архиве. Замечания и идеи пиши в комментариях внизу.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как пользоваться</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Пешком, с пустыми руками, дважды нажми X</li><li>Персонаж приседает на семь секунд со смешными звуками и оставляет «подарок»</li><li>Если кто-то увидит ближе тридцати метров, вызовут полицию</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Ещё</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Сколько секунд сидеть и как далеко видят прохожие, меняется в файле VRRelief.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Relief-0.6.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать для теста</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%94%D0%B5%D0%BB%D0%B0%20%D0%B2%20%D0%BA%D1%83%D1%81%D1%82%D0%B0%D1%85%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%94%D0%B5%D0%BB%D0%B0%20%D0%B2%20%D0%BA%D1%83%D1%81%D1%82%D0%B0%D1%85%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="stories" data-t="Случаи на улице">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Случаи на улице</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">в тесте</p>
+<img src="pic-stories.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Примерно раз в полчаса к тебе подходит прохожий: просит подвезти, доверяет посылку, зовёт ловить вора или грабит.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">Этот мод в тестировании</p><p style="margin: 6px 0 0">Он может работать некорректно: подвисать, странно выглядеть или делать не то, что ждёшь. Скачивая его, ты помогаешь его проверить.</p><p style="margin: 8px 0 0">Можешь и доработать его сам с помощью нейросети: исходный код лежит в архиве. Замечания и идеи пиши в комментариях внизу.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Что случается</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Подвезти: человек просит отвезти его и платит. Иногда его ищет полиция, тогда платит вдвое</li><li>Посылка: отвези и передай. Иногда внутри наркотики, и за тобой погоня, но и плата двойная</li><li>Вор: догони его, отбери сумку и верни хозяину</li><li>Грабитель: отдашь деньги, уйдёт. Откажешь, нападёт с ножом</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как отвечать</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Своим голосом: «да» или «нет». Можно и расспросить</li><li>Без голоса: телефон, «Настройки», «Случай на улице»</li><li>Там же можно вызвать случай прямо сейчас</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Что нужно</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Для голоса нужен мод «Разговор с прохожими». Без него просьба приходит текстом</li><li>Для меню нужен мод «Предметы в телефоне»</li><li>На миссиях, при погоне и на ходу никто не подходит</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Stories-1.0.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать для теста</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%A1%D0%BB%D1%83%D1%87%D0%B0%D0%B8%20%D0%BD%D0%B0%20%D1%83%D0%BB%D0%B8%D1%86%D0%B5%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%A1%D0%BB%D1%83%D1%87%D0%B0%D0%B8%20%D0%BD%D0%B0%20%D1%83%D0%BB%D0%B8%D1%86%D0%B5%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="house" data-t="Дом у маяка">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Дом у маяка</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">в тесте</p>
+<img src="pic-house.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Купи дом у маяка Эль-Гордо за миллион игровых долларов и заходи внутрь.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">Этот мод в тестировании</p><p style="margin: 6px 0 0">Он может работать некорректно: подвисать, странно выглядеть или делать не то, что ждёшь. Скачивая его, ты помогаешь его проверить.</p><p style="margin: 8px 0 0">Можешь и доработать его сам с помощью нейросети: исходный код лежит в архиве. Замечания и идеи пиши в комментариях внизу.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Как купить</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Приезжай к маяку Эль-Гордо, на карте есть значок</li><li>Придёт сообщение: дом продаётся за $1 000 000</li><li>Встань в жёлтый круг у двери и нажми A. Деньги спишутся, дом твой</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Внутри</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Круг станет синим: встань в него, и ты внутри</li><li>Выйти: отойди и снова встань туда, где появился</li><li>Интерьер выбирается в телефоне: старый фермерский дом, дом Франклина, дом Майкла или квартира Флойда</li><li>Дверь не та: встань у нужной и выбери «Дверь здесь» в телефоне</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-House-1.1.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать для теста</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%94%D0%BE%D0%BC%20%D1%83%20%D0%BC%D0%B0%D1%8F%D0%BA%D0%B0%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%94%D0%BE%D0%BC%20%D1%83%20%D0%BC%D0%B0%D1%8F%D0%BA%D0%B0%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="watch" data-t="Наручные часы">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-ru" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← Все моды</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Наручные часы</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">в тесте</p>
+<img src="pic-watch.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Сообщения из Telegram, WhatsApp и Discord приходят прямо в игру. Экран со временем на руке ещё делаем.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">Этот мод в тестировании</p><p style="margin: 6px 0 0">Он может работать некорректно: подвисать, странно выглядеть или делать не то, что ждёшь. Скачивая его, ты помогаешь его проверить.</p><p style="margin: 8px 0 0">Можешь и доработать его сам с помощью нейросети: исходный код лежит в архиве. Замечания и идеи пиши в комментариях внизу.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Что уже есть</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Сообщения из Telegram, WhatsApp и Discord приходят в игру обычным уведомлением</li><li>Целиком их можно прочитать в телефоне: «Настройки», «Сообщения»</li><li>Программы должны быть запущены на компьютере, можно свёрнутыми</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Что ещё не готово</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Экран со временем на запястье: он пока выключен, мы над ним работаем</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Watch-2.3.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Скачать для теста</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Нужны GTA V Legacy и GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Комментарии и идеи</h2>
+<p style="margin: 10px 0 0">Что-то не работает или есть предложение? Напиши. По комментариям я исправляю и дополняю моды.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=%D0%9D%D0%B0%D1%80%D1%83%D1%87%D0%BD%D1%8B%D0%B5%20%D1%87%D0%B0%D1%81%D1%8B%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Написать комментарий</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22%D0%9D%D0%B0%D1%80%D1%83%D1%87%D0%BD%D1%8B%D0%B5%20%D1%87%D0%B0%D1%81%D1%8B%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Читать комментарии</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Комментарии открываются на GitHub, для них нужен бесплатный аккаунт. Их видят все.</p>
+</div>
+</article>
+</div>
+</section>
+</div><footer style="background: #c3131f; padding: 32px 5vw">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 48px">
 <p style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-size: 20px">YouTubeSerj</p>
 <p style="margin: 0; max-width: 640px; font-size: 15px">Фанатский сайт. Не связан с Rockstar Games, Take-Two и авторами GTAVXR. Права на чужие моды принадлежат их авторам. Автор мода против упоминания? Напиши, уберу.</p>
@@ -355,6 +840,7 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <nav aria-label="Main menu" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 28px">
 <a href="#top-en" style="font-family: 'Dela Gothic One', Arial, sans-serif; font-size: 20px; color: #ffffff; text-decoration: none; padding: 10px 0">YouTubeSerj</a>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px">
+<span class="tohome"><a href="#top-en" style="color: #ffffff; padding: 11px 0">Home page</a></span>
 <a href="#mods-en" style="color: #ffffff; padding: 11px 0">My mods</a>
 <a href="#fixed-en" style="color: #ffffff; padding: 11px 0">Patched mods</a>
 <a href="#setup-en" style="color: #ffffff; padding: 11px 0">How to install</a>
@@ -369,6 +855,7 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 </nav>
 </header>
 
+<div class="list">
 <section id="top-en" style="background: #c3131f; padding: 0 5vw 56px">
 <img loading="lazy" width="1600" height="900" src="cover-en.jpg" alt="Comic-style cover: a player in a VR headset with a cigar, an explosion, a coin and a kitten" style="display: block; width: 100%; height: auto; max-width: 1200px; margin: 0 auto; aspect-ratio: 16 / 9; object-fit: cover">
 <div style="max-width: 1200px; margin: 0 auto; padding: 40px 0 0; display: flex; flex-wrap: wrap; gap: 28px 56px; align-items: flex-end">
@@ -386,7 +873,7 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <section id="mods-en" style="background: #ffd21f; color: #17070a; padding: 64px 5vw 72px">
 <div style="max-width: 1200px; margin: 0 auto">
 <h2 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4vw, 44px); line-height: 1.1">My mods</h2>
-<p style="margin: 14px 0 0; max-width: 640px">Ideas by YouTubeSerj, made together with Claude. For GTA V Legacy and GTAVXR. Downloads are coming soon.</p>
+<p style="margin: 14px 0 0; max-width: 640px">Ideas by YouTubeSerj, made together with Claude. For GTA V Legacy and GTAVXR. Proven mods come first, then the ones still in testing.</p>
 <div role="group" aria-label="Show mods" style="display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 24px">
 
 <button type="button" data-do="tab:all" aria-pressed="true" style="min-height: 46px; padding: 0 20px; border: 2px solid #17070a; border-radius: 6px; font: 700 16px Rubik, Arial, sans-serif; cursor: pointer; background: #17070a; color: #ffffff">All</button>
@@ -409,59 +896,17 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Cigar and lighter</h3>
 <span style="font-size: 15px; color: #5c4a4c">version 6.5</span>
 </div>
-<p style="margin: 0">Light it from the flame, bring it to your mouth and breathe out the smoke. There is a plain cigar, a Molotov and a firecracker that explodes.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Tap A twice</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
+<a href="#mod-cigar" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-cigar.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-cigar" aria-label="Download: Cigar and lighter" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Download</a>
 </article>
 
 <article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Coin</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 4.9</span>
+<span style="font-size: 15px; color: #5c4a4c">version 5.0</span>
 </div>
-<p style="margin: 0">Flip a coin with a real flick of the hand. It flies in an arc, rings and shows heads or tails.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Hold X for three seconds</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
-</article>
-
-<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Water balloon</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 1.1</span>
-</div>
-<p style="margin: 0">Throw a balloon at a passer-by. Splashes, wet clothes and angry shouts.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Take it in the phone, throw with A</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
-</article>
-
-<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Grenade arc</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 1.8</span>
-</div>
-<p style="margin: 0">A glowing red ball shows where your grenade or Molotov will land.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">The angle of your arm sets the distance</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
-</article>
-
-<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Wrist watch</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 2.3</span>
-</div>
-<p style="margin: 0">Raise your wrist to your eyes and a screen lights up with the real time and notifications from your PC.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Put it on through the phone</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
-</article>
-
-<article data-c="drive" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Cruise control</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 2.0</span>
-</div>
-<p style="margin: 0">The car keeps its speed through bends and bumps, and your hand is free.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Tap the left grip twice</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
+<a href="#mod-coin" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-coin.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-coin" aria-label="Download: Coin" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Download</a>
 </article>
 
 <article data-c="drive" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
@@ -469,9 +914,8 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Garage</h3>
 <span style="font-size: 15px; color: #5c4a4c">version 1.5</span>
 </div>
-<p style="margin: 0">Park a car at your house and it stays there for good: same colour, tuning and plate. Even if you wreck it.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Saves by itself</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
+<a href="#mod-garage" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-garage.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-garage" aria-label="Download: Garage" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Download</a>
 </article>
 
 <article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
@@ -479,59 +923,17 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Take a seat</h3>
 <span style="font-size: 15px; color: #5c4a4c">version 3.5</span>
 </div>
-<p style="margin: 0">Sit on sofas, chairs, benches and beds. Come close and look at the spot.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Y to sit down and stand up</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
+<a href="#mod-sit" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-sit.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-sit" aria-label="Download: Take a seat" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Download</a>
 </article>
 
-<article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<article data-c="drive" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Lighthouse house</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 1.1</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Cruise control</h3>
+<span style="font-size: 15px; color: #5c4a4c">version 2.0</span>
 </div>
-<p style="margin: 0">Buy a house by the El Gordo lighthouse for a million in-game dollars and go inside.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Yellow circle at the door, press A</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
-</article>
-
-<article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Kittens</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 0.6</span>
-</div>
-<p style="margin: 0">Three kittens chase a ball, rest and wander wherever you settle them.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Hold Y for three seconds</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
-</article>
-
-<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Street stories</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 1.0</span>
-</div>
-<p style="margin: 0">About every half hour a passer-by comes up to you: asks for a ride, trusts you with a parcel, needs a thief caught, or robs you.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Answer with your voice: yes or no</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
-</article>
-
-<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Weather control</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 1.3</span>
-</div>
-<p style="margin: 0">Sun, fog, thunder or snow. The weather changes smoothly, in fifteen seconds.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Ctrl with Page Up or Page Down</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
-</article>
-
-<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
-<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Bush business</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 0.6</span>
-</div>
-<p style="margin: 0">A joke mod. Your character squats in the bushes with funny sounds. If someone sees, they call the police.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Tap X twice with empty hands</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
+<a href="#mod-cruise" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-cruise.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-cruise" aria-label="Download: Cruise control" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Download</a>
 </article>
 
 <article data-c="set" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
@@ -539,19 +941,89 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Items in the phone</h3>
 <span style="font-size: 15px; color: #5c4a4c">version 6.4</span>
 </div>
-<p style="margin: 0">One menu for all the mods, right in the character’s phone: take an item, switch a mod on or off.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Phone, Settings</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
+<a href="#mod-items" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-items.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-items" aria-label="Download: Items in the phone" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Download</a>
+</article>
+
+<article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Kittens</h3>
+<span style="font-size: 15px; color: #5c4a4c">version 0.6</span>
+</div>
+<a href="#mod-kittens" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-kittens.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-kittens" aria-label="Download: Kittens" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Download</a>
+</article>
+
+<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Weather control</h3>
+<span style="font-size: 15px; color: #5c4a4c">version 1.3</span>
+</div>
+<a href="#mod-weather" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-weather.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-weather" aria-label="Download: Weather control" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #1c5fc9; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Download</a>
 </article>
 
 <article data-c="set" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
 <h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Film look</h3>
-<span style="font-size: 15px; color: #5c4a4c">version 1.0</span>
+<span style="font-size: 15px; color: #5c4a4c">in testing</span>
 </div>
-<p style="margin: 0">Four cinematic colour looks. No blur or grain, so the picture stays sharp in the headset.</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; color: #a30d18; font-weight: 500">Choose in the phone</p>
-<button type="button" disabled style="opacity: .85; min-height: 46px; border: 0; border-radius: 6px; background: #1c5fc9; color: #ffffff; font: 700 16px Rubik, Arial, sans-serif">Coming soon</button>
+<a href="#mod-film" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-film.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-film" aria-label="Test it: Film look" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Test it</a>
+</article>
+
+<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Water balloon</h3>
+<span style="font-size: 15px; color: #5c4a4c">in testing</span>
+</div>
+<a href="#mod-balloon" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-balloon.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-balloon" aria-label="Test it: Water balloon" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Test it</a>
+</article>
+
+<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Grenade arc</h3>
+<span style="font-size: 15px; color: #5c4a4c">in testing</span>
+</div>
+<a href="#mod-arc" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-arc.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-arc" aria-label="Test it: Grenade arc" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Test it</a>
+</article>
+
+<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Bush business</h3>
+<span style="font-size: 15px; color: #5c4a4c">in testing</span>
+</div>
+<a href="#mod-relief" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-relief.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-relief" aria-label="Test it: Bush business" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Test it</a>
+</article>
+
+<article data-c="world" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Street stories</h3>
+<span style="font-size: 15px; color: #5c4a4c">in testing</span>
+</div>
+<a href="#mod-stories" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-stories.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-stories" aria-label="Test it: Street stories" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Test it</a>
+</article>
+
+<article data-c="home" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Lighthouse house</h3>
+<span style="font-size: 15px; color: #5c4a4c">in testing</span>
+</div>
+<a href="#mod-house" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-house.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-house" aria-label="Test it: Lighthouse house" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Test it</a>
+</article>
+
+<article data-c="hands" style="background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700">Wrist watch</h3>
+<span style="font-size: 15px; color: #5c4a4c">in testing</span>
+</div>
+<a href="#mod-watch" tabindex="-1" aria-hidden="true" style="display: block; margin-top: auto; border: 2px solid #17070a; border-radius: 6px; overflow: hidden; line-height: 0"><img src="pic-watch.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover"></a>
+<a href="#mod-watch" aria-label="Test it: Wrist watch" style="display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 6px; background: #a83c08; color: #ffffff; font-weight: 700; font-size: 16px; text-decoration: none">Test it</a>
 </article>
 
 </div>
@@ -663,7 +1135,504 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 </div>
 </section>
 
-<footer style="background: #c3131f; padding: 32px 5vw">
+</div><div class="page" data-m="cigar" data-t="Cigar and lighter">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Cigar and lighter</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">version 6.5</p>
+<img src="pic-cigar.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Light it from the flame, bring it to your mouth and breathe out the smoke. There is a plain cigar, a Molotov and a firecracker that explodes.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Take a cigar: tap A twice with empty hands</li><li>Take the lighter: with a cigar in hand, hold X for three seconds. The lid clicks, a spark, a flame</li><li>Light up: bring the cigar to the flame and it hisses and catches</li><li>Smoke: bring the lit cigar to your mouth to inhale. Move it away and the smoke comes out</li><li>Throw the cigar: press A. It flies where the tip points</li><li>Put the lighter away: hold X for three seconds again</li><li>Throw the lighter: tap X. A burning one sets spilled petrol on fire</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Three cigars and a vape</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Change the cigar: hold A and flick the left stick up or down</li><li>The plain cigar is just for smoking</li><li>The Molotov cigar bursts into flames when it lands. Step back</li><li>The firecracker cigar explodes two seconds after the throw, but only if you lit it. Unlit, it is simply thrown away</li><li>The vape is chosen in the phone. No lighter needed, and a big cloud of vapour instead of smoke</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">More</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Throwing distance: hold A and flick the left stick left or right, from 0.5 to 10 metres</li><li>The lighter model is chosen in the phone</li><li>Everything works the same in a car</li><li>Taking out a weapon puts the cigar away</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Cigar-6.5.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Cigar%20and%20lighter%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Cigar%20and%20lighter%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="coin" data-t="Coin">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Coin</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">version 5.0</p>
+<img src="pic-coin.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Flip a coin with a real flick of the hand. It flies in an arc, rings and shows heads or tails.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to flip it</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Take it: with empty hands hold X for three seconds. Let go of the button and the coin stays in your hand</li><li>Flip it: flick your right hand up sharply, no button needed</li><li>It spins, lands with a ring, and the screen says heads or tails</li><li>Put it away: hold X for three seconds again</li><li>Distance: with the coin in hand hold X and press A, the metres run by themselves, from 0.5 to 15</li><li>In a car the coin appears almost at once</li><li>Flip as many as you like. Each one lies for a minute and disappears</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">The coin makes friends</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>A woman within three metres of the coin walks up and picks it up</li><li>She walks beside you, gets into your car and sits next to you on a sofa</li><li>Only one goes with you. If another picks up a coin, the first one leaves</li><li>Say goodbye: hold B for about a second</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">For adults, 18+</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>In a quiet place a menu with adult scenes appears. Nothing starts unless you choose it</li><li>Do not use them on stream</li><li>Not wanted at all: set WomenPickUp=false in VRCoin.ini and only the coin remains</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Coin-5.0.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Coin%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Coin%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="garage" data-t="Garage">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Garage</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">version 1.5</p>
+<img src="pic-garage.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Park a car at your house and it stays there for good: same colour, tuning and plate. Even if you wreck it.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Bring a car home, park it in the garage or the yard and get out. It saves by itself</li><li>Drove off, wrecked it, left it in town: come home and it stands there in one piece</li><li>Colour, tuning and plate are kept</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Where it works</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>The houses of Franklin, Michael, Trevor and Floyd, and the lighthouse house</li><li>Up to four cars per garage</li><li>A car left on the road is not saved, the mod tells you to pull into the yard</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">More</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Moved the car to another garage: it lives there now, with no double</li><li>Remove: stand next to it, phone, Settings, Garage, remove the saved car nearby</li><li>Boats, planes and the character’s own car are not saved</li><li>The mod touches nothing during missions</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Garage-1.5.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Garage%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Garage%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="sit" data-t="Take a seat">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Take a seat</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">version 3.5</p>
+<img src="pic-sit.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Sit on sofas, chairs, benches and beds. Come close and look at the spot.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Walk up to an armchair, chair, sofa or bench and look at the spot. “Y - sit down” appears</li><li>Press Y. The mod finds the backrest and seats you the right way</li><li>Stand up: Y again, or push the left stick</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">At home</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>You can sit on any sofa, chair, armchair and pouf, and on beds too</li><li>The red sofa at Franklin’s: press A while seated and the TV comes on. A second press changes the channel, a third turns it off</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">No prompt?</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Stand with your back to the sofa and press F6, or choose sit / stand in the phone</li><li>Next to a car Y means getting in, so sit down through the phone</li><li>Sitting crooked: height and angle are set in VRSit.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Sit-3.5.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Take%20a%20seat%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Take%20a%20seat%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="cruise" data-t="Cruise control">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Cruise control</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">version 2.0</p>
+<img src="pic-cruise.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">The car keeps its speed through bends and bumps, and your hand is free.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Get up to at least 10 km/h and tap the left grip twice</li><li>The car keeps its speed through bends and over bumps</li><li>Switch off: touch the brake, press the gas hard, or tap the left grip twice again</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">More</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>You can draw a weapon and shoot while cruising, the right grip does not brake</li><li>On the keyboard: NumPad 0</li><li>The button and the units, kilometres or miles, are set in VRCruiseControl.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Cruise-Control-2.0.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Cruise%20control%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Cruise%20control%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="items" data-t="Items in the phone">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Items in the phone</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">version 6.4</p>
+<img src="pic-items.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">One menu for all the mods, right in the character’s phone: take an item, switch a mod on or off.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to open it</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Take out the character’s phone and open Settings: the mod menu is there</li><li>F9 on the keyboard</li><li>When you are seated, the menu opens as soon as you take the phone out</li><li>The normal game menu is still there: it is the last line</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">What is inside</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Take a cigar, the lighter, a coin or a balloon</li><li>Sit down and stand up</li><li>Garage, lighthouse house, street stories, film look</li><li>Switch any mod on or off, the choice is remembered</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">What you need</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Install it first: it makes the others easy to control</li><li>An item works only if its own mod is installed</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Items-6.4.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Items%20in%20the%20phone%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Items%20in%20the%20phone%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="kittens" data-t="Kittens">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Kittens</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">version 0.6</p>
+<img src="pic-kittens.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Three kittens chase a ball, rest and wander wherever you settle them.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Stand where you want the kittens and hold Y for three seconds</li><li>Three kittens chase a ball, bat it with their paws, rest and wander, different every time</li><li>The spot is remembered and they will be there next time</li><li>Move them: hold Y for three seconds at a new spot</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">More</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>It will not work next to a car, where Y gets you in. Step away</li><li>The number of kittens is set in VRKittens.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Kittens-0.6.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Kittens%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Kittens%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="weather" data-t="Weather control">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Weather control</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">version 1.3</p>
+<img src="pic-weather.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Sun, fog, thunder or snow. The weather changes smoothly, in fifteen seconds.</p>
+
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Ctrl and Page Up: next weather</li><li>Ctrl and Page Down: previous one</li><li>In a loop: auto, sunny, clear, clouds, overcast, fog, rain, thunder, snow</li><li>It changes smoothly over fifteen seconds. The choice is shown at the bottom of the screen</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">More</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Choose Auto and the weather changes by itself again</li><li>Keys and speed are set in VRWeatherControl.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Weather-Control-1.3.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Weather%20control%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Weather%20control%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="film" data-t="Film look">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Film look</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">in testing</p>
+<img src="pic-film.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Four cinematic colour looks. No blur or grain, so the picture stays sharp in the headset.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">This mod is in testing</p><p style="margin: 6px 0 0">It may not work properly: it can freeze, look odd or do something unexpected. By downloading it you help to test it.</p><p style="margin: 8px 0 0">You can also improve it yourself with an AI: the source code is in the archive. Leave your notes and ideas in the comments below.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Phone, Settings, Film look</li><li>Film: warm light and blue shadows. On from the start</li><li>Three more: soft warm, hot desert and contrast</li><li>Stronger or weaker: five steps</li><li>You can switch it off there too</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">More</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>When the game changes the colours itself, the mod waits and then brings yours back</li><li>The menu needs “Items in the phone”</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Film-Look-1.0.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download to test</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Film%20look%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Film%20look%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="balloon" data-t="Water balloon">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Water balloon</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">in testing</p>
+<img src="pic-balloon.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Throw it and it bursts: a splash, a puddle and a fire put out.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">This mod is in testing</p><p style="margin: 6px 0 0">It may not work properly: it can freeze, look odd or do something unexpected. By downloading it you help to test it.</p><p style="margin: 8px 0 0">You can also improve it yourself with an AI: the source code is in the archive. Leave your notes and ideas in the comments below.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Take one: with empty hands stand still and hold A for three seconds. Let go of the button and the balloon stays in your hand</li><li>Throw: tap A. It flies where your hand points</li><li>It bursts on impact: water splashes and a puddle stays on the ground</li><li>The water puts out fire within four metres: the ground, cars, people and yourself</li><li>Put it away: choose it in the phone or press F8</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">More</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>You can also take it through the phone: Settings, Water balloon, or with F8</li><li>You cannot take one while holding a cigar, the lighter, a coin or a weapon</li><li>There is no balloon in buses, taxis, trucks and emergency vehicles, but there is in a normal car</li><li>The throwing strength is set in VRBalloon.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Water-Balloon-1.2.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download to test</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Water%20balloon%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Water%20balloon%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="arc" data-t="Grenade arc">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Grenade arc</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">in testing</p>
+<img src="pic-arc.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">A glowing red ball shows where your grenade or Molotov will land.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">This mod is in testing</p><p style="margin: 6px 0 0">It may not work properly: it can freeze, look odd or do something unexpected. By downloading it you help to test it.</p><p style="margin: 8px 0 0">You can also improve it yourself with an AI: the source code is in the archive. Leave your notes and ideas in the comments below.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Take a grenade, a Molotov, a sticky bomb or a snowball</li><li>A glowing red ball shows where it will land</li><li>Arm down: a very short throw. Arm stretched out or raised: as far as possible</li><li>When you swing, the point freezes where you aimed</li><li>Throw as usual and it lands there</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Keys</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Insert: aim with your hand, with your eyes, or throw as in the normal game</li><li>Page Up and Page Down: the longest distance, from 5 to 50 metres</li><li>Home: another look of the ball</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Throw-Arc-1.8.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download to test</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Grenade%20arc%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Grenade%20arc%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="relief" data-t="Bush business">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Bush business</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">in testing</p>
+<img src="pic-relief.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">A joke mod. Your character squats in the bushes with funny sounds. If someone sees, they call the police.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">This mod is in testing</p><p style="margin: 6px 0 0">It may not work properly: it can freeze, look odd or do something unexpected. By downloading it you help to test it.</p><p style="margin: 8px 0 0">You can also improve it yourself with an AI: the source code is in the archive. Leave your notes and ideas in the comments below.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to use</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>On foot, with empty hands, tap X twice</li><li>Your character squats for seven seconds with funny sounds and leaves a “gift”</li><li>If anyone within thirty metres sees it, they call the police</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">More</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>How long it takes and how far people can see are set in VRRelief.ini</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Relief-0.6.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download to test</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Bush%20business%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Bush%20business%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="stories" data-t="Street stories">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Street stories</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">in testing</p>
+<img src="pic-stories.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">About every half hour a passer-by comes up to you: asks for a ride, trusts you with a parcel, needs a thief caught, or robs you.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">This mod is in testing</p><p style="margin: 6px 0 0">It may not work properly: it can freeze, look odd or do something unexpected. By downloading it you help to test it.</p><p style="margin: 8px 0 0">You can also improve it yourself with an AI: the source code is in the archive. Leave your notes and ideas in the comments below.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">What can happen</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>A ride: someone asks you to drive them and pays. Sometimes the police want them, and then they pay double</li><li>A parcel: deliver it. Sometimes there are drugs inside and you are chased, but the pay is double too</li><li>A thief: catch him, take the bag and return it to its owner</li><li>A robber: hand over the money and he leaves. Refuse and he attacks with a knife</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to answer</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>With your own voice: yes or no. You can ask questions too</li><li>Without a voice: phone, Settings, Street story</li><li>You can also call a story right now from there</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">What you need</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Voices need the “Talk to passers-by” mod. Without it the request comes as text</li><li>The menu needs “Items in the phone”</li><li>Nobody comes up during missions, chases or while you are driving</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Stories-1.0.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download to test</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Street%20stories%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Street%20stories%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="house" data-t="Lighthouse house">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Lighthouse house</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">in testing</p>
+<img src="pic-house.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Buy a house by the El Gordo lighthouse for a million in-game dollars and go inside.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">This mod is in testing</p><p style="margin: 6px 0 0">It may not work properly: it can freeze, look odd or do something unexpected. By downloading it you help to test it.</p><p style="margin: 8px 0 0">You can also improve it yourself with an AI: the source code is in the archive. Leave your notes and ideas in the comments below.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">How to buy it</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Come to the El Gordo lighthouse, there is an icon on the map</li><li>A message arrives: the house is for sale for $1,000,000</li><li>Stand in the yellow circle at the door and press A. The money is taken and the house is yours</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Inside</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>The circle turns blue: stand in it and you are inside</li><li>Leave: step away and stand again where you appeared</li><li>The interior is chosen in the phone: an old farmhouse, Franklin’s house, Michael’s house or Floyd’s flat</li><li>Wrong door: stand at the right one and choose “Door here” in the phone</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-House-1.1.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download to test</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Lighthouse%20house%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Lighthouse%20house%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<div class="page" data-m="watch" data-t="Wrist watch">
+<section style="background: #ffd21f; color: #17070a; padding: 36px 5vw 72px">
+<div style="max-width: 860px; margin: 0 auto">
+<a href="#mods-en" style="display: inline-flex; align-items: center; min-height: 44px; color: #17070a; font-weight: 700">← All mods</a>
+<article style="margin-top: 14px; background: #ffffff; border: 2px solid #17070a; border-radius: 8px; padding: clamp(20px, 4vw, 40px)">
+<h1 style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-weight: 400; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.12; text-wrap: balance">Wrist watch</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5c4a4c">in testing</p>
+<img src="pic-watch.jpg" alt="" width="800" height="480" style="display: block; width: 100%; height: auto; margin-top: 20px; border: 2px solid #17070a; border-radius: 6px">
+<p style="margin: 20px 0 0; font-size: 19px">Messages from Telegram, WhatsApp and Discord arrive right in the game. The wrist screen with the time is still in the making.</p>
+<div style="margin-top: 20px; padding: 16px 20px; border: 2px solid #a83c08; border-radius: 6px; background: #fff3e0"><p style="margin: 0; font-weight: 700; font-size: 19px">This mod is in testing</p><p style="margin: 6px 0 0">It may not work properly: it can freeze, look odd or do something unexpected. By downloading it you help to test it.</p><p style="margin: 8px 0 0">You can also improve it yourself with an AI: the source code is in the archive. Leave your notes and ideas in the comments below.</p></div>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">What works so far</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Messages from Telegram, WhatsApp and Discord reach the game as a normal notification</li><li>Read them in full in the phone: Settings, Messages</li><li>The programs must be running on your PC, minimised is fine</li></ul>
+
+<h2 style="margin: 28px 0 10px; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Not ready yet</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>The screen with the time on your wrist: it is switched off for now, we are working on it</li></ul>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="VR-Watch-2.3.zip" download style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 6px; background: #14803c; color: #ffffff; font-weight: 700; text-decoration: none">Download to test</a>
+
+<p style="margin: 0; font-size: 15px; color: #5c4a4c">Needs GTA V Legacy and GTAVXR</p>
+</div>
+<div style="margin-top: 36px; padding-top: 24px; border-top: 2px solid #17070a">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700; color: #a30d18">Comments and ideas</h2>
+<p style="margin: 10px 0 0">Something does not work, or you have an idea? Write to me. I fix and improve the mods based on your comments.</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues/new?title=Wrist%20watch%3A%20" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; background: #17070a; color: #ffffff; font-weight: 700; text-decoration: none">Write a comment</a><a href="https://github.com/youtubeserj/youtubeserj.github.io/issues?q=is%3Aissue%20in%3Atitle%20%22Wrist%20watch%22" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 2px solid #17070a; border-radius: 6px; color: #17070a; font-weight: 700; text-decoration: none">Read comments</a></div>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5c4a4c">Comments open on GitHub and need a free account. Everyone can see them.</p>
+</div>
+</article>
+</div>
+</section>
+</div><footer style="background: #c3131f; padding: 32px 5vw">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 48px">
 <p style="margin: 0; font-family: 'Dela Gothic One', Arial, sans-serif; font-size: 20px">YouTubeSerj</p>
 <p style="margin: 0; max-width: 640px; font-size: 15px">A fan site. Not affiliated with Rockstar Games, Take-Two or the authors of GTAVXR. Other people’s mods belong to their authors. An author who minds being listed? Write to me and I will remove it.</p>
@@ -672,16 +1641,26 @@ document.documentElement.lang=v;document.title=v==='ru'?"Моды для GTA 5 �
 </div>
 </div>
 <script>
+// each mod has its own address: #mod-coin, #mod-garage and so on
+function route(){
+  var h=location.hash.slice(1),m=/^mod-(\w+)$/.exec(h),hit=0;
+  document.querySelectorAll('.page').forEach(function(p){var on=!!m&&p.dataset.m===m[1];p.classList.toggle('on',on);if(on){hit=1;if(p.closest('.v-'+document.documentElement.lang))document.title=p.dataset.t+' — YouTubeSerj'}});
+  document.documentElement.classList.toggle('one',!!hit);
+  if(hit)window.scrollTo({top:0,behavior:'instant'});
+  else{document.title=titles[document.documentElement.lang];var t=h&&document.getElementById(h);if(t)t.scrollIntoView()}
+}
+addEventListener('hashchange',route);
 var titles={"ru":"Моды для GTA 5 в VR — YouTubeSerj","en":"GTA 5 mods for VR — YouTubeSerj"};
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-do]');if(!b)return;var p=b.dataset.do.split(':');
   if(p[0]==='lang'){try{localStorage.setItem('lang',p[1])}catch(x){}
-    document.documentElement.lang=p[1];document.title=titles[p[1]];
+    document.documentElement.lang=p[1];var y=scrollY;route();scrollTo({top:y,behavior:'instant'});
     var o=document.querySelector('.v-'+p[1]+' [data-do="lang:'+p[1]+'"]');if(o)o.focus({preventScroll:true});return}
   document.querySelectorAll('[data-do^="tab:"]').forEach(function(t){var on=t.dataset.do==='tab:'+p[1];
     t.setAttribute('aria-pressed',on);t.style.background=on?'#17070a':'#ffd21f';t.style.color=on?'#ffffff':'#17070a'});
   document.querySelectorAll('[data-c]').forEach(function(a){a.hidden=p[1]!=='all'&&a.dataset.c!==p[1]});
 });
+route();
 </script>
 </body>
 </html>
